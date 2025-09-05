@@ -1,8 +1,8 @@
 # Vulnerable Password Checker
 
-⚠️ **WARNING: This code is deliberately vulnerable and should NEVER be used in production!**
+⚠️ **WARNING: This code is deliberately vulnerable!**
 
-This C program demonstrates multiple common security vulnerabilities found in password checking systems. It's designed for educational purposes to help understand security flaws.
+This C program demonstrates multiple common security vulnerabilities found in password checking systems. It's designed to be exploited.
 
 ## Vulnerabilities Included
 
@@ -47,26 +47,3 @@ gcc -o vulnerable_password_checker vulnerable_password_checker.c
 ## Default Credentials
 - Username: any
 - Password: `admin123`
-
-## Educational Use Only
-
-This code is intended for:
-- Learning about security vulnerabilities
-- Understanding how NOT to write secure code
-- Security training and awareness
-- Penetration testing practice
-
-## Real-World Security Best Practices
-
-To write secure password checking code, you should:
-1. Use `fgets()` instead of `gets()`
-2. Implement proper bounds checking
-3. Use secure string functions (`strncpy`, `snprintf`)
-4. Hash passwords with strong algorithms (bcrypt, Argon2)
-5. Never log passwords in plaintext
-6. Implement proper input validation
-7. Use parameterized queries for database operations
-8. Implement rate limiting
-9. Use secure random number generators
-10. Follow the principle of least privilege
-
